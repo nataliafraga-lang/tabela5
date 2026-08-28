@@ -1,0 +1,89 @@
+body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #dbe3eb;
+            color: #44549c;
+            padding: 30px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 950px;
+            background-color: #8e95cc;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgb(124, 112, 155);
+        }
+
+        h2 {
+            font-size: 1.6rem;
+            color: #1e293b;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #3b82f6;
+            padding-bottom: 8px;
+        }
+
+        .tabela-container {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #e0dff0;
+            border: 1px solid #e2e8f0;
+        }
+
+        /* Estilo do Cabeçalho da Tabela */
+        thead th {
+            background-color: #0f172a;
+            color: #ffffff;
+            font-size: 1rem;
+            font-weight: 600;
+            padding: 14px 16px;
+            text-align: left;
+            border-bottom: 3px solid #3b82f6;
+        }
+
+        /* Estilo das Células */
+        tbody th[scope="row"] {
+            background-color: #f8fafc;
+            color: #1e293b;
+            font-weight: 700;
+            text-align: left;
+            padding: 12px 16px;
+            border-bottom: 1px solid #e2e8f0;
+            border-right: 1px solid #e2e8f0;
+            font-family: monospace;
+            font-size: 0.95rem;
+        }
+
+        td {
+            padding: 12px 16px;
+            border-bottom: 1px solid #e2e8f0;
+            font-size: 0.9rem;
+            vertical-align: top;
+        }
+
+        tbody tr:hover {
+            background-color: #f1f5f9;
+        }
+
+        /* Formatação do Código CSS dentro da Tabela */
+        pre {
+            margin: 0;
+            background-color: #0f172a;
+            color: #38bdf8;
+            padding: 10px;
+            border-radius: 6px;
+            font-family: Consolas, 'Courier New', monospace;
+            font-size: 0.85rem;
+            white-space: pre-wrap;
+        }
+
+        .descricao {
+            color: #718fb8;
+            font-size: 0.9rem;
+            line-height: 1.4;
+        }
